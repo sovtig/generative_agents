@@ -27,6 +27,26 @@ SHADOW_NO_GO. Nothing here is canon.
 - Palette: navy `#0B1D3A`, burgundy `#6E1423`, cream `#F3E5C3`,
   gold `#C9A227`, lit-window gold `#FFC95C`, sleeping blue `#16283F`.
 
+## First residents created: Masha and Vera
+
+Created first on Maxim's Dec 24, 2026 ruling, from the Hyperagent packet
+files (`resident_v07.py`, `vera_v07_bottom_dock.py` /
+`vera_v06_shadow_ux.py`), ahead of the rest of the roster wiring:
+
+- **Masha** — resident writer, home Biblioteka Mefodiya. Warm, concrete
+  inherited detail. Daily plan: write resident scenes in the morning,
+  15:00 reading hour at the Library of Methodius (picks up a shelved
+  book, canon/draft seal into her memory stream), 21:00 reflection.
+- **Vera** — UX / bottom-dock guardian, home Kreml Maxima. Precise,
+  player-first, chaos-killing. Daily plan: 09:00 dock check (one opaque
+  bottom dock, 48px targets, no top-zone controls, calm phone),
+  market, 21:00 reflection.
+
+Both carry memory stream, plan, and reflection entries in the phone
+view. Lit truth stated honestly wherever they appear: Kreml Maxima
+3/22, Arkhiv Lomonosova 3/5, town 6/101 — partial, six districts
+dark; creating residents lights no seat. Coin 432 conserved.
+
 ## Brain mapping (Smallville architecture → Maximgrad)
 
 Per resident, four modules hooked to the agent main loop:
