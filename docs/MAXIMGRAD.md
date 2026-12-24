@@ -45,6 +45,36 @@ Dossiers hold profile metadata (name, home district, work, goals,
 memories, relationships, inventory, full conversation log) accessible to
 the resident brain for dialogue generation.
 
+## Town buildings
+
+- **Library of Methodius** — the town library, placed in the
+  **Biblioteka Mefodiya** district. Always say the full name,
+  "Library of Methodius." Residents visit and read there as part of
+  their daily plans (reading hour, study, borrowing a book for the
+  evening); a visit is an observation in the resident's memory stream
+  and can feed the 21:00 reflection. On entry the building opens to
+  its interior: tall shelves, rolling ladder, green reading lamps,
+  reading tables, clock, globe. Residents enter through the door,
+  read on the interior floor, and exit at the same door — no roof
+  climbing, no floating. The district's lit-seat truth is unchanged
+  by visits: Biblioteka Mefodiya stays dark (0/6) until a real seat
+  lights; shadow reading never lights a seat.
+- **Shelved book objects** in the Library of Methodius are the actual
+  books/stories from the Library of Methodius records; residents pick
+  one up and read it, and the title + seal enter their memory stream.
+  Canon labeled canon, drafts labeled draft, never promoted by play:
+  - Canon: *Morena, Vesna & Nadya*; *The Gravedigger's Blood*;
+    *What Crosses the Sill*; *Four Rings Under Stormlight*.
+  - Draft (not canon): *The Inspectors* (draft-only Kursk chapter,
+    Phase 7 not approved); *The Document* (awaiting Maxim's ruling);
+    *The Architecture of the Morning Star* (shelved draft, entry 24,
+    authorship unconfirmed).
+  - Shelved story files (seal as recorded, not relabeled here):
+    *The Last Thing Standing*; *The Oracle and the Traveler*; the
+    eight recovered Athena pieces shelved Dec 7–8, 2026.
+  Titles not in the records are not invented; new shelving is Maxim's
+  ruling, not a simulation event.
+
 ## World rules
 
 - Full day/night cycle with moving time; the economy runs on time.
@@ -79,6 +109,8 @@ the resident brain for dialogue generation.
    planning, observation — visible in dossiers.
 3. Day/night cycle drives light, routines, and economy timing.
 4. Interiors open on entry; zero roof climbing / footprint violations.
+   Library of Methodius stands in Biblioteka Mefodiya; residents
+   visit, enter through the door, and read inside.
 5. Lit truth 6/101 and coin 432 conserved across days and save/load.
 6. Bottom-dock-only controls, calm phone, targets and debounce as above.
 7. NO GO until Maxim plays it on his physical phone and rules.
